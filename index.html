@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield Password Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛡️ CyberShield</h1>
+
+        <p class="tagline">
+            Protect Your Digital Identity
+        </p>
+
+        <p class="subtitle">
+            Password Strength Analyzer
+        </p>
+
+        <div class="card">
+
+            <label>Password</label>
+
+            <div class="password-container">
+
+                <input type="password" id="password" placeholder="Enter your password">
+
+                <button type="button" id="toggle-password">
+                    👁️
+                </button>
+
+            </div>
+
+            <div class="strength-bar">
+                <div id="strength-fill"></div>
+            </div>
+
+            <h3 id="strength-text">
+                Strength: Weak
+            </h3>
+
+            <div class="score">
+                Score:
+                <span id="score">0</span>/100
+            </div>
+
+            <div class="checklist">
+
+                <p id="upper">
+                    ❌ Uppercase Letter
+                </p>
+
+                <p id="lower">
+                    ❌ Lowercase Letter
+                </p>
+
+                <p id="number">
+                    ❌ Number
+                </p>
+
+                <p id="special">
+                    ❌ Special Character
+                </p>
+
+                <p id="length">
+                    ❌ Minimum 8 Characters
+                </p>
+                <p class="privacy-note">
+                    🔒 Passwords are analyzed locally and never stored.
+                </p>
+
+            </div>
+
+            <div class="suggestions">
+
+                <h3>Security Requirements</h3>
+
+                <ul>
+                    <li>Use uppercase letters</li>
+                    <br/>
+                    <li>Use lowercase letters</li>
+                    <br />
+                    <li>Include numbers</li>
+                    <br />
+                    <li>Include special characters</li>
+                    <br />
+                    <li>Keep length above 8</li>
+                </ul>
+
+            </div>
+
+            <button id="generate-btn">
+                🔑 Generate Strong Password
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
